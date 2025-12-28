@@ -1,0 +1,32 @@
+# 排除临时文件
+tmpfile
+*.tmp
+
+# 排除编译生成的文件
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# 排除可执行文件
+parser
+parser.exe
+a.out
+
+# 排除IDE配置文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 排除编译目录
+build/
+dist/
+bin/
+obj/
+
+# 排除系统文件
+.DS_Store
+Thumbs.db
